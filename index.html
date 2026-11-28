@@ -79,6 +79,10 @@ input:focus,textarea:focus{border-color:var(--sky);outline:0}
 .certs li{break-inside:avoid;padding:.55rem 0 .55rem 1.6rem;position:relative;border-bottom:1px solid var(--line);font-size:.92rem}
 .certs li::before{content:"✔";position:absolute;left:0;color:var(--sky)}
 .certs small{color:var(--mute)}
+.certs small{display:block}
+.vc{display:inline-block;margin-top:.35rem;padding:.2rem .75rem;border:1px solid var(--sky);border-radius:999px;font-size:.78rem;font-weight:600;color:var(--sky);text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.vc:hover{background:var(--sky);color:var(--ink);transform:translateY(-2px)}
+
 .contact a.big{display:block;font-size:clamp(1.1rem,3.5vw,1.9rem);font-weight:800;text-decoration:none;word-break:break-all;margin-bottom:1rem;transition:color .2s}
 .contact a.big:hover{color:var(--sky)}
 footer{text-align:center;color:var(--mute);font-size:.85rem;padding:4rem 1rem 2rem}
@@ -92,7 +96,7 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:4rem 1rem 2r
 <canvas id="bg" aria-hidden="true"></canvas>
 <nav>
   <b>Shadin<span style="color:var(--sky)">.dev</span></b>
-  <ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#certs">Certifications</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#certs">Certifications</a></li><li><a href="#awards">Awards</a></li><li><a href="#contact">Contact</a></li></ul>
 </nav>
 
 <section id="hero">
@@ -161,7 +165,6 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:4rem 1rem 2r
 </section>
 
 <section id="certs" class="rv">
-  <section id="certs" class="rv">
   <h2>Certifications</h2>
   <ul class="certs">
     <li>AWS Academy Graduate: Cloud Security Foundations <small>AWS Academy</small><a class="vc" href="https://drive.google.com/file/d/1kETwkhnRUhdXr4FNPsUNV6qdSM_kOI0e/view?usp=drive_link" target="_blank" rel="noopener" aria-label="View certificate: AWS Academy Graduate: Cloud Security Foundations">View certificate ↗</a></li>
@@ -184,7 +187,7 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;padding:4rem 1rem 2r
     <div><b style="display:block;font-size:1.1rem">President’s Scout Award</b><span style="color:var(--mute)">Bangladesh Scouts · 2018<br>Presented by Hon’ble Md. Abdul Hamid, then President of Bangladesh</span></div>
   </div>
 </section>
-  
+
 <section id="contact" class="contact rv">
   <h2>Let’s work together</h2>
   <a class="big" href="mailto:niamulkabirshadhin@gmail.com">niamulkabirshadhin@gmail.com</a>
